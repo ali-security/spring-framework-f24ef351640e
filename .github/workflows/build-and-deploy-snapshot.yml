@@ -1,9 +1,6 @@
 name: Build and Deploy Snapshot
 on:
-  push:
-    branches:
-      - 7.0.x
-      - 7.0.x-internal
+  workflow_dispatch:
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
 jobs:
